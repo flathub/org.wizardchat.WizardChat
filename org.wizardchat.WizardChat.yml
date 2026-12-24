@@ -19,8 +19,8 @@ modules:
       - cp -a bin lib share /app/
     sources:
       - type: archive
-        url: https://gitlab.com/api/v4/projects/wizardchat%2Fwizardchat/packages/generic/wizardchat-desktop/v26.12.11-next.2/wizardchat-26.12.11-linux-x86_64.tar.gz
-        sha256: 'cde9d4ed562db12d2be66b90e93e8b17f900e5c82b434c81b15d71348baa67e7'
+        url: https://gitlab.com/api/v4/projects/88253244/packages/generic/wizardchat-desktop/v26.12.10/wizardchat-26.12.10-linux-x86_64.tar.gz
+        sha256: 'a2d1ee6ced981cea1307b19ddb206742a8484cd6fdf6cb259090729d16558606'
         strip-components: 0
         only-arches: [x86_64]
         x-checker-data:
