@@ -19,8 +19,8 @@ modules:
       - cp -a bin lib share /app/
     sources:
       - type: archive
-        url: https://gitlab.com/api/v4/projects/88253244/packages/generic/wizardchat-desktop/v26.12.11/wizardchat-26.12.11-linux-x86_64.tar.gz
-        sha256: '434242dea86b1eb58a316365f871baa06f34352e4d64b7237d91c20a92fbadc6'
+        url: https://gitlab.com/api/v4/projects/88253244/packages/generic/wizardchat-desktop/v26.12.12/wizardchat-26.12.12-linux-x86_64.tar.gz
+        sha256: '22a834dcf90a6fb3e9e241cb2ee5950f3cd451eef8ff1f689e6e8b208bd03c96'
         strip-components: 0
         only-arches: [x86_64]
         x-checker-data:
@@ -29,8 +29,8 @@ modules:
           version-query: .version
           url-query: .downloads.tarball
       - type: archive
-        url: https://gitlab.com/api/v4/projects/wizardchat%2Fwizardchat/packages/generic/wizardchat-desktop/v26.12.11/wizardchat-26.12.11-linux-aarch64.tar.gz
-        sha256: '2d2fa71b888d58ad831b1208fba11a8db32c74fb363b1b177f3b6f6d2cc6bd69'
+        url: https://gitlab.com/api/v4/projects/wizardchat%2Fwizardchat/packages/generic/wizardchat-desktop/v26.12.12/wizardchat-26.12.12-linux-aarch64.tar.gz
+        sha256: '9112c106b87cb1ebaa27988f74cb83e2cf89f81a53fdac3990a83fbcc2c92931'
         strip-components: 0
         only-arches: [aarch64]
         x-checker-data:
